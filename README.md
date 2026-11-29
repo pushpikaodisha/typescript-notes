@@ -4,16 +4,22 @@
 
 ![TypeScript 5](https://img.shields.io/badge/TypeScript_5-1e293b?style=flat-square) ![Strict ES2022 Modules](https://img.shields.io/badge/Strict_ES2022_Modules-1e293b?style=flat-square) ![LocalStorage Sync](https://img.shields.io/badge/LocalStorage_Sync-1e293b?style=flat-square) ![Responsive Grid](https://img.shields.io/badge/Responsive_Grid-1e293b?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
-![TypeScript Notes Official Banner](assets/banner.svg)
+![TypeScript Notes Official Banner](docs/banner.svg)
 
 ## 📌 Executive Overview
 Strict TypeScript 5 notes workstation (`src/types.ts`, `src/NoteManager.ts`, `src/main.ts` compiled to `dist/`) with category counts, pinning, color accents, tag search, and `Ctrl+N` / `Esc` shortcuts.
+
+### Key Features
+- Strict TypeScript 5 (`ES2022` modules) architecture with declaration files
+- Category counters, note pinning, color accents, and instant tag search
+- JSON backup export/import, Markdown export, and `Ctrl+N` / `Esc` shortcuts
+- Automated ESM smoke test (`npm test`)
 
 ---
 
 ## 🏛️ System Architecture
 
-![TypeScript Notes Architecture Diagram](assets/diagram.svg)
+![TypeScript Notes Architecture Diagram](docs/diagram.svg)
 
 ---
 
@@ -21,7 +27,7 @@ Strict TypeScript 5 notes workstation (`src/types.ts`, `src/NoteManager.ts`, `sr
 
 Below is a genuine live capture rendered from the running local application:
 
-![TypeScript Notes Live Interface](assets/screenshot.png)
+![TypeScript Notes Live Interface](docs/preview.png)
 
 ---
 

@@ -1,13 +1,16 @@
 {
-  "name": "typescript-notes",
-  "version": "1.0.0",
-  "description": "TypeScript Notes — Client-Side Demo Workspace",
-  "scripts": {
-    "build": "tsc",
-    "watch": "tsc --watch",
-    "dev": "tsc && start index.html"
-  },
-  "devDependencies": {
-    "typescript": "^5.4.0"
-  }
+    "name":  "typescript-notes",
+    "version":  "1.0.0",
+    "description":  "TypeScript Notes — Client-Side Demo Workspace",
+    "scripts":  {
+                    "build":  "tsc",
+                    "watch":  "tsc --watch",
+                    "dev":  "tsc \u0026\u0026 start index.html",
+                    "test":  "node tests/smoke.test.mjs"
+                },
+    "devDependencies":  {
+                            "typescript":  "^5.4.0"
+                        },
+    "type":  "module",
+    "author":  "Pushpika Odisha"
 }
